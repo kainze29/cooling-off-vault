@@ -61,6 +61,22 @@ For the live test the locker's base duration was temporarily set to 120 seconds
    feed price back to $2,000
    (0x4a884ccfa02a02f4f9b311d702c6a92edefc9bdaf5a166e4a6bbe3afc8316c49).
 
+## Demo video, 27 Nov 2026
+
+Text-only demo (no voiceover), 94 seconds, 1920x1080: demo/cooling-off-vault-demo.mp4
+(also in Google Drive, folder "Cooling-Off Vault Demo").
+The locked-frontend scene shows a third real lock, triggered live during filming:
+base duration temporarily 120 seconds on Lasna
+(0x83fa5743893ff7aca8fec6e2a31497ccc37b845b7450c2a2e27b51dcf63bc889), then
+feed.crash(2000), $2,000 to $1,600
+(0x077efa0196489a5060db4bcee1261d4e8cd1164c935d70a57311351e26a1c8fe);
+the vault locked (lockCount = 3) and the frontend showed LOCKED with the countdown.
+After filming, production state was restored again: base duration 3 days
+(0x6bc736c4c60fe16fcec65af4bfaaa8e8e6f4f94c608cfd08983744cf50b0e1cc) and price $2,000
+(0x4eae283176b6013a6b9b17846985c81fdc04109b64c6b352a228ffd5c9cf7e88), verified on-chain.
+Transaction proof screenshots in the video use Blockscout (base-sepolia.blockscout.com)
+because Basescan's Cloudflare check blocked every capture route; the hashes are identical.
+
 ## Notes
 
 - Lock duration scales with the drop: duration = baseDuration x dropBps / thresholdBps,
