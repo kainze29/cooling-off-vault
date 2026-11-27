@@ -1,11 +1,14 @@
 # Demo video script, Cooling-Off Vault
 
-Format: 16:9, 1920x1080. Target length 100 to 130 seconds, hard cap under 3 minutes.
-Narration: English, Gemini TTS voice Fenrir. Captions burned in, synced to narration.
+Format: 16:9, 1920x1080. Target length 60 to 90 seconds, hard cap under 3 minutes.
+NO voiceover (user decision 27 Nov 2026: an AI voice would be obvious; text only).
+The lines below appear as large on-screen text, one scene at a time, each held long
+enough to read comfortably (roughly 0.45 seconds per word, minimum 4 seconds).
+A very quiet instrumental music bed is allowed; no voice of any kind.
 Visuals: real screenshots of the live frontend at https://kainze29.github.io/cooling-off-vault/
 plus explorer pages for the real test transactions. No mockups.
 
-## Narration (verbatim)
+## On-screen text (verbatim)
 
 1. TITLE
 "This is Cooling-Off Vault, built on the Reactive Network, for the Set It and Forget It track."
@@ -49,6 +52,6 @@ plus explorer pages for the real test transactions. No mockups.
 
 - The demo lock uses a temporary 120 second base duration (240 second lock for a
   20 percent drop); production configuration is 3 days base, restored after filming.
-- Music: quiet bed under narration, well below the voice.
+- Music: very quiet instrumental bed only, no voice. Scene timing comes from text length, not audio.
 - Copy the finished MP4 to Google Drive immediately after rendering, before
   reporting back, with file name, size and sha256.
