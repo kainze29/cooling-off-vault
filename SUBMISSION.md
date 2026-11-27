@@ -2,6 +2,9 @@
 
 Reactive Omni Buildathon (DoraHacks), track: Set It and Forget It.
 Deployed and verified end to end on testnets, 27 Nov 2026.
+SUBMITTED to DoraHacks 27 Nov 2026, status Under Review:
+https://dorahacks.io/build/52134 (account: Google kusindara17@gmail.com;
+video field uses the direct MP4 link to demo/cooling-off-vault-demo.mp4 in this repo).
 
 ## Contracts
 
